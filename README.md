@@ -1,10 +1,10 @@
-# AimLabsUltimateUnlocker (for AimLabs 2.1.1.1)
+# AimLabsUltimateUnlocker (for AimLabs 2.1.3)
 <img width="1145" height="99" alt="image" src="https://github.com/user-attachments/assets/732bb829-13b5-462c-8352-3f5c267c06d2" />
 A Unity mod for AimLabs that enables AimLabs Pro (previously AimLabs+) subscription for free, unlocks paid skins, and more.
 
 Players shouldn't have to pay just to improve.
 
-Working on AimLabs version 2.1.1.1-8409. May work for newer versions.
+Working on AimLabs version 2.1.3. May work for newer versions.
 
 Only usable with MelonLoader v0.7.4-ci.2673 Open-Beta or newer. To get version, enable "Nightly builds" in the MelonLoader Installer if 0.7.4 is not out yet.
 
