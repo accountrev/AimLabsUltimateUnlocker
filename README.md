@@ -71,7 +71,7 @@ A notification system that alerts the player anything about the mod.
 <img width="557" height="130" alt="image" src="https://github.com/user-attachments/assets/366b076f-8f5f-4f72-9265-709a9aa6bc69" />
 
 ## Installation
-1. Download the [MelonLoader installer](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.1) and patch AimLabs with MelonLoader (0.7.1 or latest version works).
+1. Download the [MelonLoader installer](https://github.com/LavaGang/MelonLoader/releases/latest) and patch AimLabs with MelonLoader (v0.7.4-ci.2673 Open-Beta or latest version works).
 2. Download the [latest release of the mod](https://github.com/accountrev/AimLabsUltimateUnlocker/releases/latest) for MelonLoader.
 3. Once AimLabs has been patched with MelonLoader, run it once to generate libraries. Wait for the menus to fully start up.
 4. Close AimLabs after main menu loads.
